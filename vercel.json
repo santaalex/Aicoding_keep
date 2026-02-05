@@ -1,0 +1,12 @@
+{
+    "rewrites": [
+        {
+            "source": "/v3/:path*",
+            "destination": "https://api.mingdao.com/v3/:path*"
+        },
+        {
+            "source": "/v2/:path*",
+            "destination": "https://api.mingdao.com/v2/:path*"
+        }
+    ]
+}
